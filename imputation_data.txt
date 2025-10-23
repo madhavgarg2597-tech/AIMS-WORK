@@ -1,0 +1,6 @@
+Name,Marks,Age
+Riya,85,18
+Arjun,,19
+Madhav,75,
+Sneha,,20
+Karan,90,
